@@ -1,3 +1,17 @@
+# 🛡️ GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades
+
+Projeto desenvolvido como desafio final do **Bootcamp Santander Cibersegurança (DIO)**, especializando o **DIO Agent** para atuar como mentor de AppSec e análise defensiva.
+
+## 🚀 Especialização e Melhoria Implementada
+* **Objetivo:** Transformar o agente para que, em vez de dar respostas imediatas, ele investigue o contexto do ambiente e padronize a análise de risco (**Impacto, Probabilidade e Severidade**).
+* **Arquivos Criados e Alterados:**
+  * `skills/vulnerability-analysis/SKILL.md`: Roteiro de investigação contextual e classificação padronizada de risco.
+  * `agent/knowledge/security-basics.md`: Base de conhecimento sobre vulnerabilidade, ameaça, risco, tríade CID e boas práticas.
+  * `agent/persona.md`: Ajuste de comportamento analítico e defensivo.
+  * `AGENTS.md`: Registro da skill `vulnerability-analysis` na tabela principal.
+* **Como Executar no Harness:** Clonar este repositório, abrir a pasta raiz no harness (como **Hermes** ou **Google Antigravity**) e iniciar uma conversa descrevendo um cenário de código ou servidor.
+
+
 # 🤖 DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
@@ -6,7 +20,6 @@ O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos
 
 Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
 
----
 
 ## ✨ Três palavras para começar
 
